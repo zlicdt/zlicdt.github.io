@@ -83,6 +83,15 @@
   </url>
   
   <url>
+    <loc>https://blog.zlicdt.top/2009/03/16/cpp-fast-out-of-memory/</loc>
+    
+    <lastmod>2026-11-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.zlicdt.top/2026/02/09/foxconn-mt7922-linux/</loc>
     
     <lastmod>2026-11-07</lastmod>
@@ -101,6 +110,15 @@
   </url>
   
   <url>
+    <loc>https://blog.zlicdt.top/2024/01/06/hexo-fluid-with-gitalk/</loc>
+    
+    <lastmod>2026-11-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.zlicdt.top/2024/01/19/gpg-tourial/</loc>
     
     <lastmod>2026-11-07</lastmod>
@@ -110,25 +128,7 @@
   </url>
   
   <url>
-    <loc>https://blog.zlicdt.top/2009/03/16/cpp-fast-out-of-memory/</loc>
-    
-    <lastmod>2026-11-07</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.zlicdt.top/2022/12/15/katago/</loc>
-    
-    <lastmod>2026-11-07</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.zlicdt.top/2024/01/06/hexo-fluid-with-gitalk/</loc>
     
     <lastmod>2026-11-07</lastmod>
     
@@ -164,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://blog.zlicdt.top/2026/01/31/nvwupd-log/</loc>
+    <loc>https://blog.zlicdt.top/2023/01/02/random-makeing-note/</loc>
     
     <lastmod>2026-11-07</lastmod>
     
@@ -173,7 +173,7 @@
   </url>
   
   <url>
-    <loc>https://blog.zlicdt.top/2023/01/02/random-makeing-note/</loc>
+    <loc>https://blog.zlicdt.top/2026/01/31/nvwupd-log/</loc>
     
     <lastmod>2026-11-07</lastmod>
     
@@ -238,7 +238,7 @@
 
   <url>
     <loc>https://blog.zlicdt.top/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -246,133 +246,133 @@
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Talk/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/algorithm/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Algorithm/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Linux/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Docker/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/CPU/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.zlicdt.top/tags/git/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.zlicdt.top/tags/GPG/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/C/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.zlicdt.top/tags/AI/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://blog.zlicdt.top/tags/git/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/hexo/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.zlicdt.top/tags/GPG/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.zlicdt.top/tags/AI/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Tailscale/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Tutorial/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/ssh/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.zlicdt.top/tags/Software/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Electron/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.zlicdt.top/tags/Software/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Minecraft/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/vim/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/tags/Goods/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -381,28 +381,28 @@
   
   <url>
     <loc>https://blog.zlicdt.top/categories/Algorithm/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/categories/Software/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/categories/Programming/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.zlicdt.top/categories/Log/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
